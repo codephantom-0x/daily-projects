@@ -1,0 +1,49 @@
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  color: #fff;
+}
+
+.card {
+  background: rgba(68, 147, 197, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  width: 280px;
+  box-shadow: 0 4px 20px rgba(198, 196, 196, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.avatar {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  border: 3px solid #fff;
+  margin-bottom: 15px;
+}
+
+.bio {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.links a {
+  display: inline-block;
+  margin: 5px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: #00b4db;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.links a:hover {
+  background: #0083b0;
+}
