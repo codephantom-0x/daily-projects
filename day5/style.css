@@ -1,0 +1,23 @@
+body {
+  background-color: #f0f0f0;
+  font-family: sans-serif;
+  text-align: center;
+}
+h1{
+  color: #1e90ff;
+}
+.box {
+  background-color: #fc0;
+  width: 200px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+#changcolorBtn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border:none;
+  border-radius: 8px;
+  cursor: pointer;
+}
